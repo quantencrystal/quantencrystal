@@ -14,3 +14,29 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+### 🛠 Tech Stack
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>🌐 Webentwicklung</strong><br><br>
+      <img src="https://skillicons.dev" alt="Webentwicklung" />
+    </td>
+    <td valign="top" width="50%">
+      <strong>💻 Scripting & Automation</strong><br><br>
+      <img src="https://skillicons.dev" alt="Scripting" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>🖥️ Server & Infrastruktur</strong><br><br>
+      <img src="https://skillicons.dev" alt="Server Administration" />
+    </td>
+    <td valign="top" width="50%">
+      <strong>🚀 CI/CD & DevOps</strong><br><br>
+      <img src="https://skillicons.dev" alt="CI/DevOps" />
+    </td>
+  </tr>
+</table>
